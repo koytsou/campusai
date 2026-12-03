@@ -1,0 +1,17 @@
+
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: campusai-db
+    environment:
+      POSTGRES_USER: campusai
+      POSTGRES_PASSWORD: campusai
+      POSTGRES_DB: campusai
+    ports:
+      - "5432:5432"
+    volumes:
+      - campusai_db:/var/lib/postgresql/data
+
+volumes:
+  campusai_db:

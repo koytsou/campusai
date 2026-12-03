@@ -1,0 +1,27 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Next
+node_modules/
+.next/
+out/
+
+# Environment files (copy the .env.example files instead)
+.env
+.env.local
+!.env.example
+
+# Uploaded course material
+apps/backend/storage/
+apps/backend/uploads/
+
+# Editors / OS
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
